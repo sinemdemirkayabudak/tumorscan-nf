@@ -19,6 +19,13 @@ wheels/
 .history/
 *.log
 
+# Nextflow
+work/
+.nextflow/
+
+# Ruff
+.ruff_cache/
+
 # Testing and Coverage
 .pytest_cache/
 .coverage
